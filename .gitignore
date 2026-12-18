@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dados brutos e processados podem ser grandes: não vão para o GitHub
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Pesos de modelos treinados (arquivos grandes)
+*.pt
+*.bin
+*.safetensors
+checkpoints/
